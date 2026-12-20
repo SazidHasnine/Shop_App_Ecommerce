@@ -17,7 +17,7 @@ class ProductProvider extends ChangeNotifier {
 
   ProductProvider({required this.productRepository, this.autoFetch = true}){
     if(autoFetch){
-
+        
     }
   }
 

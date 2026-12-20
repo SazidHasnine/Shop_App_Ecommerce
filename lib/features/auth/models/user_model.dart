@@ -21,7 +21,7 @@ class UserModel {
     this.role,
   });
 
-  String get username => username;
+  String get userName => username;
 
   String get fullName => '$firstName $lastName'.trim();
 
